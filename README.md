@@ -1,2 +1,1 @@
-# knowledge-agent
-"Autonomous crypto knowledge graph agent that learns from live market data &amp; self-improves"
+# VARAKH Knowledge Agent\n\nSelf-improving agent that:\n- Watches live Coinbase data\n- Discovers market patterns\n- Stores insights in a Neo4j knowledge graph\n- Rewrites its own strategies\n\n## Status\nActive: Learning SOL/USDC inefficiencies (03:00 UTC)\n
